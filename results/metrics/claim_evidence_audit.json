@@ -1,0 +1,201 @@
+{
+  "command": "E:/anaconda/python.exe scripts/check_claim_evidence.py",
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3"
+  },
+  "depth": {
+    "raw_all_rows": {
+      "n": 1091078,
+      "min": 0.0,
+      "max": 245.0,
+      "unique_values": 236,
+      "quantiles": {
+        "p1": 19.0,
+        "p5": 20.0,
+        "p25": 22.0,
+        "p50": 23.0,
+        "p75": 25.0,
+        "p95": 70.0,
+        "p99": 245.0
+      }
+    },
+    "clean_all_rows": {
+      "n": 857822,
+      "min": 15.0,
+      "max": 60.0,
+      "unique_values": 46,
+      "quantiles": {
+        "p1": 19.0,
+        "p5": 20.0,
+        "p25": 22.0,
+        "p50": 23.0,
+        "p75": 24.0,
+        "p95": 28.0,
+        "p99": 44.0
+      }
+    }
+  },
+  "parameter_counts": {
+    "mlp_seed0": 198145,
+    "mlp_seed1": 198145,
+    "mlp_seed2": 198145,
+    "linear": 773
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "seed_statistics": {
+    "mae": {
+      "mean": 165.0573082335409,
+      "std_ddof1": 0.637206708003321,
+      "range": 1.1678168831609241
+    },
+    "rmse": {
+      "mean": 233.72005106335448,
+      "std_ddof1": 0.27916687903217297,
+      "range": 0.5576242840371606
+    },
+    "spearman": {
+      "mean": 0.8021616420658019,
+      "std_ddof1": 0.00024273891936539492,
+      "range": 0.0004641511656339192
+    }
+  },
+  "ridge": {
+    "lambda": 0.0001,
+    "condition_number": 38731002818.35641,
+    "accepted_grid_val_mae_range_cp": 0.0004925349670372725,
+    "uniqueness_conditions": "N >= 1, lambda > 0, all weights penalized, one unpenalized intercept",
+    "solver": "numpy.linalg.solve on augmented regularized normal equations"
+  },
+  "mae_improvement_vs_linear_percent": {
+    "all_test": 5.466805169648891,
+    "unseen_train_test": 5.450233617163666
+  },
+  "histories": {
+    "0": {
+      "epochs": 11,
+      "best_epoch": 8,
+      "train_online_first_cp": 256.9905062001934,
+      "train_online_last_cp": 148.73955632107572,
+      "train_online_monotone_nonincreasing": true,
+      "best_val_cp": 167.14604444470643,
+      "last_val_cp": 168.84056996787703,
+      "post_best_val_cp": [
+        168.15528461863397,
+        171.38178592560158,
+        168.84056996787703
+      ],
+      "restored_model_train_mae_cp": 146.17627749870894,
+      "restored_model_val_mae_cp": 167.14604444470643
+    },
+    "1": {
+      "epochs": 11,
+      "best_epoch": 8,
+      "train_online_first_cp": 255.95459694358658,
+      "train_online_last_cp": 148.37823478897135,
+      "train_online_monotone_nonincreasing": true,
+      "best_val_cp": 166.29272943112866,
+      "last_val_cp": 167.51878790676724,
+      "post_best_val_cp": [
+        169.28850503700926,
+        169.32423534663332,
+        167.51878790676724
+      ],
+      "restored_model_train_mae_cp": 144.9085723521918,
+      "restored_model_val_mae_cp": 166.29272943112863
+    },
+    "2": {
+      "epochs": 11,
+      "best_epoch": 8,
+      "train_online_first_cp": 256.1956974988256,
+      "train_online_last_cp": 148.35798583223342,
+      "train_online_monotone_nonincreasing": true,
+      "best_val_cp": 165.38267720471532,
+      "last_val_cp": 180.66635189275294,
+      "post_best_val_cp": [
+        167.25707916755223,
+        180.7550655695489,
+        180.66635189275294
+      ],
+      "restored_model_train_mae_cp": 145.98089929844872,
+      "restored_model_val_mae_cp": 165.3826772047153
+    }
+  },
+  "learning_rate_grid_summary": [
+    {
+      "learning_rate": 0.01,
+      "val_mae_cp": 167.14604444470643,
+      "status": "ok",
+      "epochs": 11,
+      "best_epoch": 8,
+      "fit_sec": 82.048
+    },
+    {
+      "learning_rate": 0.03,
+      "val_mae_cp": 172.76004104632068,
+      "status": "ok",
+      "epochs": 8,
+      "best_epoch": 5,
+      "fit_sec": 55.977
+    },
+    {
+      "learning_rate": 0.05,
+      "val_mae_cp": 177.2391817624864,
+      "status": "ok",
+      "epochs": 10,
+      "best_epoch": 7,
+      "fit_sec": 59.414
+    }
+  ],
+  "metric_timing": {
+    "train_curve": "online batch predictions before each parameter update",
+    "val_curve": "epoch-end frozen model",
+    "saved_train_val": "restored best-epoch model"
+  },
+  "evidence_gaps": [
+    "Only selected learning rate per-seed histories are saved; rejected rates have summary records only.",
+    "No repeated data splits or independent datasets for uncertainty estimation.",
+    "Original test comparison also differs in optimization and regularization; causal tactical attribution remains untested.",
+    "No saved alternative-lambda weight vectors to infer parameter sensitivity from validation MAE."
+  ],
+  "files_sha256": {
+    "scripts/check_claim_evidence.py": "2afa730fea069981712a52fbca637cda051ca31125899efd51119662a4f7bb8c",
+    "src/data.py": "a69d01240367d947e84461aaf4cc18ff92a83edf7ef7dd1917d3d1844f35fbf4",
+    "src/models/linear.py": "cf7aa30d5706aa726b855b86e228bf615728c93ccb56d89b9212a2700576588d",
+    "src/models/mlp.py": "4e4e1fca7c8d1125b08b682783b1c9ca85e9b7dc584ae2933025804b865101a0",
+    "scripts/make_final_figures.py": "f1e903224db71ea6663a3aec7b052db911c016cd6d5c3cb8d2bc56570391659b",
+    "results/metrics/linear.json": "ae6b37c1e82a563e6344be1cbb85e67d9954f7d695132dbdd1c90c8667c44ce0",
+    "results/metrics/mlp.json": "036a2eecfb577a9b393922dbcaf9a743dc9e0b8cf5566e2b9d579bcd8f2df5a6",
+    "results/metrics/input_overlap_audit.json": "e8b01429e99d14a3d837b1dad6e648fd15e501bed0f1497cee43b353413edcf6",
+    "data/raw/positions.csv": "5ad3f54319c67f874694841f7f8944b6db6431cd5ce2b61ee04a55e4381d1d53",
+    "data/processed/positions_clean.parquet": "d0f680c38de2bf060d983c1675f159b09c2a20ec2e5e41bd6601dc8f32dfdac0",
+    "results/metrics/final_mlp_seeds.csv": "d9b72edc389144d212a98cd8a9e09c6cee46afa8f31df1f3bc7fea55ac8f6977",
+    "results/models/mlp_seed0.meta.json": "4af762880d8302c8b2000fb0d4d954094cf429d80dc7c28a94721cc3636d21e2",
+    "results/models/mlp_seed0.npz": "9f5fc7d67ca66107861862b246c6655f4b4f5aa44ed51b34d89f638d4817ced5",
+    "results/models/mlp_seed1.meta.json": "c925ced3e06a1cc084949c745cf4d460e172d50918a8c5cc9f45010cc4e19c02",
+    "results/models/mlp_seed1.npz": "0ffea05ee3377d3e4780f021f323ee8e7ee8ce74526a9ed8a403892e7e6a25ec",
+    "results/models/mlp_seed2.meta.json": "36b205732d9ee404aaeb2b7db9fa0c3a92b59ac68a89c802baf600536dc1a6b1",
+    "results/models/mlp_seed2.npz": "a2a857c3acb64d3896c28bc85cb1d54344656730e970c3a5b0fb7aae103fd57d",
+    "results/models/linear.npz": "7dff5eabfe64f1085f79a143a8511933fd3e2fe56d9a284f1fd88b17a574ae7e",
+    "results/models/linear.meta.json": "4504cb311fbdde846f817e84754c3262d22f1888af2e7b01c8d727ea67e88277",
+    "results/architecture_ablation/summary.json": "066f724a32c332787e0ab06e56af4f5c8c77639d1ae63bfc180ebf2339b2d2ac",
+    "results/encoding_ablation/summary.json": "239d1381a2a7214bb4b554c30446a7c567271922af97f6de8b50b1ef8e4f3b44"
+  },
+  "supplementary_architecture_ablation": {
+    "completed_fits": 12,
+    "planned_fits": 12,
+    "evaluation": "validation only; original test set previously used in other analyses",
+    "summary_path": "results/architecture_ablation/summary.json"
+  },
+  "supplementary_encoding_ablation": {
+    "completed_fits": 8,
+    "evaluation": "validation only; original test set previously used in other analyses",
+    "common_val_rows": 82951,
+    "summary_path": "results/encoding_ablation/summary.json"
+  }
+}

@@ -1,0 +1,15 @@
+model: mlp
+features_dir: data/processed/features
+output_dir: results/architecture_ablation
+learning_rate: 0.01
+l2: 1.0e-4
+batch_size: 256
+max_epochs: 30
+patience: 3
+seeds: [0, 1, 2]
+blas_threads: 1
+configurations:
+  - {id: relu_h64, hidden: 64, activation: relu}
+  - {id: relu_h128, hidden: 128, activation: relu}
+  - {id: relu_h256, hidden: 256, activation: relu}
+  - {id: identity_h256, hidden: 256, activation: identity}

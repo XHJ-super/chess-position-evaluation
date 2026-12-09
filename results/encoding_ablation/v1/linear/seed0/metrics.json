@@ -1,0 +1,25 @@
+{
+  "model": "linear",
+  "validation_only": true,
+  "activation": null,
+  "seed": 0,
+  "hidden": null,
+  "fit_sec": 15.725800700020045,
+  "epochs": 0,
+  "best_epoch": 0,
+  "parameter_count": 773,
+  "splits": {
+    "train": {
+      "n": 687478,
+      "mae": 174.56906535512195,
+      "rmse": 246.16191601401502,
+      "spearman": 0.7813802628432298
+    },
+    "val": {
+      "n": 83783,
+      "mae": 175.79429319506787,
+      "rmse": 247.45789053777733,
+      "spearman": 0.7775962070136133
+    }
+  }
+}

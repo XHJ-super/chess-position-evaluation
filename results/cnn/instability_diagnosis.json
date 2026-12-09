@@ -1,0 +1,112 @@
+{
+  "cell": "C",
+  "seed": 0,
+  "lr": 0.001,
+  "note": "eval_bn=BN running stats（报告口径）；batchstats=BN 用当前批次统计量",
+  "rows": [
+    {
+      "epoch": 1,
+      "train_mse": 6.612434756692399,
+      "val_eval_bn": 232.50746547314284,
+      "val_batchstats": 165.44700831908676,
+      "test_eval_bn": 231.99904988482203,
+      "test_batchstats": 165.52851511206663
+    },
+    {
+      "epoch": 2,
+      "train_mse": 5.055952139804578,
+      "val_eval_bn": 190.26185258544115,
+      "val_batchstats": 162.98724482594264,
+      "test_eval_bn": 189.014620232335,
+      "test_batchstats": 162.20965061581504
+    },
+    {
+      "epoch": 3,
+      "train_mse": 4.757205260055931,
+      "val_eval_bn": 212.43854414023335,
+      "val_batchstats": 160.85204218505694,
+      "test_eval_bn": 211.20903273912637,
+      "test_batchstats": 159.32706557738015
+    },
+    {
+      "epoch": 4,
+      "train_mse": 4.588640240845617,
+      "val_eval_bn": 154.68856221263655,
+      "val_batchstats": 150.82252789922143,
+      "test_eval_bn": 154.559773278668,
+      "test_batchstats": 150.655802591243
+    },
+    {
+      "epoch": 5,
+      "train_mse": 4.429051692252086,
+      "val_eval_bn": 286.1593831142235,
+      "val_batchstats": 163.13319186602686,
+      "test_eval_bn": 286.4607545069965,
+      "test_batchstats": 161.9120794267994
+    },
+    {
+      "epoch": 6,
+      "train_mse": 4.307639502893325,
+      "val_eval_bn": 161.8417318003615,
+      "val_batchstats": 149.83070475250705,
+      "test_eval_bn": 161.5750487044837,
+      "test_batchstats": 149.20115039060528
+    },
+    {
+      "epoch": 7,
+      "train_mse": 4.213729455341273,
+      "val_eval_bn": 194.43743151310994,
+      "val_batchstats": 149.06829921039042,
+      "test_eval_bn": 193.20246571017407,
+      "test_batchstats": 148.13701653303977
+    },
+    {
+      "epoch": 8,
+      "train_mse": 4.117930905701908,
+      "val_eval_bn": 183.3976442462177,
+      "val_batchstats": 148.21768361456736,
+      "test_eval_bn": 183.4558700917781,
+      "test_batchstats": 147.40440882590485
+    },
+    {
+      "epoch": 9,
+      "train_mse": 4.050478618658859,
+      "val_eval_bn": 147.4977064045613,
+      "val_batchstats": 146.3883317017856,
+      "test_eval_bn": 146.8220428742848,
+      "test_batchstats": 145.894036255736
+    },
+    {
+      "epoch": 10,
+      "train_mse": 3.9870184056436124,
+      "val_eval_bn": 153.38752336532696,
+      "val_batchstats": 147.12429076453458,
+      "test_eval_bn": 153.10594934165658,
+      "test_batchstats": 147.01836699334189
+    },
+    {
+      "epoch": 11,
+      "train_mse": 3.9350872414146614,
+      "val_eval_bn": 171.52754231331798,
+      "val_batchstats": 145.5237757033749,
+      "test_eval_bn": 171.35405110183035,
+      "test_batchstats": 144.92298419326738
+    },
+    {
+      "epoch": 12,
+      "train_mse": 3.895089154026524,
+      "val_eval_bn": 173.1128346821411,
+      "val_batchstats": 147.88890137587111,
+      "test_eval_bn": 172.5574590757659,
+      "test_batchstats": 147.1351450430284
+    },
+    {
+      "epoch": 13,
+      "train_mse": 3.845201056912448,
+      "val_eval_bn": 146.17855210024985,
+      "val_batchstats": 145.6441122074427,
+      "test_eval_bn": 145.96753396682846,
+      "test_batchstats": 145.1393584618073
+    }
+  ]
+}

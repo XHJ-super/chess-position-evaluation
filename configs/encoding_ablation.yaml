@@ -1,0 +1,14 @@
+output_dir: results/encoding_ablation
+versions:
+  v1: data/processed/features
+  v2_stm_vertical: data/processed/features_v2_stm_vertical
+hidden: 256
+activation: relu
+learning_rate: 0.01
+regularization: 1.0e-4
+l2: 1.0e-4
+batch_size: 256
+max_epochs: 30
+patience: 3
+seeds: [0, 1, 2]
+blas_threads: 1

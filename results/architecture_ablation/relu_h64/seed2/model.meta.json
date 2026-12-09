@@ -1,0 +1,56 @@
+{
+  "model": "mlp",
+  "activation": "relu",
+  "architecture": [
+    772,
+    64,
+    1
+  ],
+  "learning_rate": 0.01,
+  "l2": 0.0001,
+  "batch_size": 256,
+  "max_epochs": 30,
+  "patience": 3,
+  "seed": 2,
+  "epochs_trained": 5,
+  "best_epoch": 2,
+  "best_val_mae_cp": 190.2537650516628,
+  "history": [
+    {
+      "epoch": 1,
+      "train_mae_cp": 257.6831399123238,
+      "val_mae_cp": 249.12695843060467,
+      "train_mse": 12.0576418470249,
+      "val_mse": 10.713832809534122
+    },
+    {
+      "epoch": 2,
+      "train_mae_cp": 205.21675004812866,
+      "val_mae_cp": 190.2537650516628,
+      "train_mse": 7.816643691813337,
+      "val_mse": 6.7637516877264945
+    },
+    {
+      "epoch": 3,
+      "train_mae_cp": 185.15460751579988,
+      "val_mae_cp": 228.12096778872385,
+      "train_mse": 6.512136490018959,
+      "val_mse": 8.64038529967178
+    },
+    {
+      "epoch": 4,
+      "train_mae_cp": 174.92109006188483,
+      "val_mae_cp": 218.47245742368807,
+      "train_mse": 5.902451725845141,
+      "val_mse": 7.970470184350663
+    },
+    {
+      "epoch": 5,
+      "train_mae_cp": 169.3878375294977,
+      "val_mae_cp": 193.39533885107997,
+      "train_mse": 5.578352880782952,
+      "val_mse": 7.007803528444621
+    }
+  ],
+  "feature_version": "v1"
+}

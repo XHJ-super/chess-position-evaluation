@@ -1,0 +1,236 @@
+{
+  "frozen_at_utc": "2026-11-07T14:29:19.214545+00:00",
+  "frozen": {
+    "configuration": {
+      "model": "mlp",
+      "features_dir": "data/processed/features",
+      "output_dir": "results/architecture_ablation",
+      "learning_rate": 0.01,
+      "l2": 0.0001,
+      "batch_size": 256,
+      "max_epochs": 30,
+      "patience": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "blas_threads": 1,
+      "configurations": [
+        {
+          "id": "relu_h64",
+          "hidden": 64,
+          "activation": "relu"
+        },
+        {
+          "id": "relu_h128",
+          "hidden": 128,
+          "activation": "relu"
+        },
+        {
+          "id": "relu_h256",
+          "hidden": 256,
+          "activation": "relu"
+        },
+        {
+          "id": "identity_h256",
+          "hidden": 256,
+          "activation": "identity"
+        }
+      ]
+    },
+    "sha256": {
+      "configs/architecture_ablation.yaml": "ca6f30ef7fda3051e570a0bb3a55d7cdf1614d0476efe1a07d5667a88ff86c4d",
+      "scripts/run_architecture_ablation.py": "da25ca72b77ec056245f14c67c28c40b5ebdf8acc704d851a691f8585b502c3e",
+      "src/train.py": "221c0cf4ede5d07be33746a8ac742b1b4551635b86e5eee766fe33e942b50812",
+      "src/models/mlp.py": "13d7d0d401727591e7f80680307c33cd2ad79d97d98340762288cc817860b4d7",
+      "src/models/linear.py": "090048a27f2b240c87acebe8b6cfc384b9ef9a2a793f40245294acc1eb5e73e7",
+      "src/metrics.py": "ed9250abbde3c4fe53614900c6feed264f0de24f74f21346425411d78ffac65c",
+      "src/baseline.py": "b0b6ec4463d05cf6ca2491998bf586928b5ec638c9a8a7201977890729a4fa29",
+      "src/data.py": "a69d01240367d947e84461aaf4cc18ff92a83edf7ef7dd1917d3d1844f35fbf4",
+      "scripts/audit_input_overlap.py": "1b8cae664ed45e9e11fa89168f8f8ff24806af720c358e237c0cdd3be5be7ed0",
+      "data/splits/split_seed42.json": "c3a811601821e91c2f834f41daa166910a280a32629b927b4f72c8f298d5bd44",
+      "results/metrics/mlp.json": "036a2eecfb577a9b393922dbcaf9a743dc9e0b8cf5566e2b9d579bcd8f2df5a6",
+      "results/models/linear.npz": "7dff5eabfe64f1085f79a143a8511933fd3e2fe56d9a284f1fd88b17a574ae7e",
+      "results/models/linear.meta.json": "4504cb311fbdde846f817e84754c3262d22f1888af2e7b01c8d727ea67e88277",
+      "data/processed/features/meta.json": "7d9da4b95890d24825123ffc1650f4cac5c96709b0ee31ce83b647d9604dd4a1",
+      "data/processed/features/train_X.npy": "3096e49099b141dfdbb4c8f3d4a29baf8d76f60954c355b97e0da6d3d3dabbaf",
+      "data/processed/features/train_y.npy": "13e13a68971d46c3eb759ae208d78c6b2baa13d9340bc238a829d4f445dac820",
+      "data/processed/features/train_meta.parquet": "60f378af46ad254ac96ef5f8725b3a0fc00b7d09e6e8defb61e3be295c140e14",
+      "data/processed/features/val_X.npy": "1eeeda7f02e8722202ebe92f90f9306746afea7207879b79db335ead4157451d",
+      "data/processed/features/val_y.npy": "526d1f80c6d0040f24750904ecf17080ae54e6d90134a4d8d22c2db18f26a107",
+      "data/processed/features/val_meta.parquet": "880bbae15ed967e0459d84a15744442d7763acb3d214fa6d4ccc5bd1d29a74a5"
+    },
+    "environment": {
+      "python": "3.13.9",
+      "numpy": "2.3.5",
+      "pandas": "2.3.3",
+      "matplotlib": "3.10.6",
+      "blas": [
+        {
+          "user_api": "blas",
+          "internal_api": "mkl",
+          "num_threads": 1,
+          "prefix": "mkl_rt",
+          "filepath": "E:\\anaconda\\Library\\bin\\mkl_rt.2.dll",
+          "version": "2025.0-Product",
+          "threading_layer": "intel"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libiomp",
+          "filepath": "E:\\anaconda\\Library\\bin\\libiomp5md.dll",
+          "version": null
+        }
+      ]
+    }
+  },
+  "runs": [
+    {
+      "configuration": "relu_h64",
+      "seed": 0,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "2901c0880a756ca13a5ed6e517b9aefc8c209ce2deee29a408e4497dfbf353c0",
+        "model.npz": "dc67e88810064e3974e87b0bd0a290fef2c1c259d23485d10c4db9bf082cbf47",
+        "model.meta.json": "b78f4a396eb95a305614201f39bb0b94ef212402bbc77439c5233e8a64b18be9",
+        "metrics.json": "ca3dbe41f960b06116fedf1d8056f27ca45fe733ac7526b7f7da78e44a4c5403",
+        "val_predictions.parquet": "5bac08e7fd8032445e84a5853dbb87c0fe35dae6db03f9b423d70875fe99ad1b"
+      }
+    },
+    {
+      "configuration": "relu_h64",
+      "seed": 1,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "d08a5c3e5d9cc365b58c11fc0b576e37caa1cdf7ad723ec2de52d9bd09248df0",
+        "model.npz": "e77029af3ad51384eda8a2dd52c61bc8ab62e9ea11ac670cc6ae2163f640fcdb",
+        "model.meta.json": "f21c6c0813aa79277d025ff7ddad482ee5f8c527aa6660e5fa7be83963fedfde",
+        "metrics.json": "3f86a7a9c1c46a4895f252366d3e4bcab601e0ba5f25dce97d6af94faed62827",
+        "val_predictions.parquet": "c805f3e986ea8b350113c0ab380c850a1ba26e45e0169418638ee38c01a6d442"
+      }
+    },
+    {
+      "configuration": "relu_h64",
+      "seed": 2,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "14f935aeee85fba36b0ca2c47a4321ba54b9d909fe43fe2f0c73c32d6c8edafd",
+        "model.npz": "9ce69ec23d088e66be68ea3e09ffd1e1d74700b996157f3940e2d706c5d77841",
+        "model.meta.json": "b39d7e6f14f71b866f91ef76b7f2bae240058dc6aa1fd4b38d2090c31b5c42ee",
+        "metrics.json": "0e997a571a71dc1a9a29edeb287e34951029934efc0504820238622560cdc241",
+        "val_predictions.parquet": "032f8c94c8ebee435c6ec2e923614038f9a9f846a102de79583e73bd31b41dd5"
+      }
+    },
+    {
+      "configuration": "relu_h128",
+      "seed": 0,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "d59ec4539ad34a619e72f246ee3badb3e5bb5395c037bbf26de7c64f178b9e2c",
+        "model.npz": "6367a1902d7b7f5dafb42b2d6485b2ad0e4121892c348592f6151deb9544dcb3",
+        "model.meta.json": "19e1bcda1b64fb5deab6e6f6877f29d746436fad97540e8d61e4e503133eebe0",
+        "metrics.json": "f4162d09a4fcdafd4949a2c699d50f6c06b9a5a31d3afe5444f265dea29c31f2",
+        "val_predictions.parquet": "300619ff5e3996cefc1271dbde9e4eea3e1ff15dbc735557f6a5d441725e16d2"
+      }
+    },
+    {
+      "configuration": "relu_h128",
+      "seed": 1,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "5f465bd5213b68089293ae95265eaae9653bf8c635c418eef0c3b981d7f5a0a4",
+        "model.npz": "e99b85625e256602f067c8d085ebfbd1804dafe7f23e68cd496dfd8e87aa71b0",
+        "model.meta.json": "cd9410de6859f3375f1085da21b70b95926eeb178e426688d442512545716a7d",
+        "metrics.json": "1583792eadab1541c8520da019434610ba192f63832d0d7653bd9032bceed34f",
+        "val_predictions.parquet": "fb4938bca4e533fcf5b5bb423a400529c64a98c672e337e73825d8ff023aeee3"
+      }
+    },
+    {
+      "configuration": "relu_h128",
+      "seed": 2,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "d17359ac8ce567b3d9bcf9b587fbe27d2042d7dd38d691dcaac5f9a0b969d34e",
+        "model.npz": "183aedb6dec0780998b5afe0b07d56292fbda76d0bfb915b80eb8a1574788ae5",
+        "model.meta.json": "a76bef62fdda2114efa41a9a6c94074e8533af5dfcafbcfb79822aa518fcc691",
+        "metrics.json": "aef626524bcb2526d936659fb6289d9776870fff6ae081bcb1afdde2897eed47",
+        "val_predictions.parquet": "d7b995da63f922f6c50425b36042b7bb98d317a2c6bfea6eddae724e516b8ff9"
+      }
+    },
+    {
+      "configuration": "relu_h256",
+      "seed": 0,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "d19766e59648014b86139a3a2961e9048d8487f444189b6700f5978065b98509",
+        "model.npz": "9f5fc7d67ca66107861862b246c6655f4b4f5aa44ed51b34d89f638d4817ced5",
+        "model.meta.json": "8048091a9987c74658a3de97086372ad5091cc24d850399da115c86dae084136",
+        "metrics.json": "89011b46a071c9e4a371f33deadce0d036d1b762d9c98c796ce1e08a1fe2745e",
+        "val_predictions.parquet": "b683ab238528eb1a8b1769260c70bbd767476e9891d5e94507a2ef92c2fd7397"
+      }
+    },
+    {
+      "configuration": "relu_h256",
+      "seed": 1,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "f2389ae0a5b2b5f00f94329bb06eb120824187314c86c0a62c57a9a1ae49f4ce",
+        "model.npz": "0ffea05ee3377d3e4780f021f323ee8e7ee8ce74526a9ed8a403892e7e6a25ec",
+        "model.meta.json": "4106b649375c48bd5649ea0ebdb5f972b2728e159791ff5c98793e7b930eda65",
+        "metrics.json": "47c97dfe4ef7dde0d84f16cd636ff789c3fe55f32ff7a8248f0fda81e617ddfd",
+        "val_predictions.parquet": "6203ee4f1f34820f0f82569a7a9825b13693ed1cec0c7f3fba717d55191a468d"
+      }
+    },
+    {
+      "configuration": "relu_h256",
+      "seed": 2,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "0b1d72309c6c410c693a9123ec3acf8c790c4a5e4dac63e8bd944d7c9e045ee3",
+        "model.npz": "a2a857c3acb64d3896c28bc85cb1d54344656730e970c3a5b0fb7aae103fd57d",
+        "model.meta.json": "f85c5f40e5a47af6ede4b1675a9e0ba5b5afade66ee1550586727615bdbb206b",
+        "metrics.json": "680b3415a702dbbc0b8485bab54eb136509ec986b2c766c3f2c21800def309fe",
+        "val_predictions.parquet": "5d012ad1a9f619ac550e82d792174f74510eb87dc55b52ed40413bcfcb8972a9"
+      }
+    },
+    {
+      "configuration": "identity_h256",
+      "seed": 0,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "89d754a1e138b5a31f84e8e744f74bf51507bf801b9952e7e5a11514555df95e",
+        "model.npz": "7b19085549d33b191474ea042710614eea30fe5bfee9ee62e606fbaf535a1809",
+        "model.meta.json": "dcc292105c1a5e1c04dbd00a7c4ca7fb9720b3fa7d924dca5105686ff63cfe1d",
+        "metrics.json": "1838de47bbdf6638370a070587712e9d04efa54863859aeff07b5cea6a25980c",
+        "val_predictions.parquet": "10c3f754ad6ccdf2644e513bfb52c103f96105bbeddcc72aa8bf8841a7d603b7"
+      }
+    },
+    {
+      "configuration": "identity_h256",
+      "seed": 1,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "9c0a17085cc9a2bf4d763a7d229cd0af6470dbae07f209282b23b3f5a4d969c8",
+        "model.npz": "8423915c99295e8b11aa57bf28a97bdc8c6bc5a864594d9959ad541b1584ab19",
+        "model.meta.json": "08a22ed03a50346368f7b3e63bd9e7f6a71f58008902b008485cea52e223be6e",
+        "metrics.json": "5a43f4f9ebda8f1525576f301477a870b1a7c93e4bae9cfd409daecc2d69cd8f",
+        "val_predictions.parquet": "820a0a6ee42071ea472ce18ff398d661e2b94c06a460dae0cc96fe403baa5f78"
+      }
+    },
+    {
+      "configuration": "identity_h256",
+      "seed": 2,
+      "status": "complete",
+      "artifacts_sha256": {
+        "run.yaml": "63503e0b7e1b690401f64d4655572b4e93909711d2055da52e12906841305545",
+        "model.npz": "7dba0705344ca59339af8292cb8789a7bd41694b9b2d57e65a05265f5c0e22a6",
+        "model.meta.json": "616d050e2abe5a599e8d42bde4556005d2c789540dcb8c1fbd11ca502ca13927",
+        "metrics.json": "caac0d465c60312a484c8264f8bbd7db6d3264309245af5d948fd326411c3455",
+        "val_predictions.parquet": "36a753382c6dfb3c1b38b0987f761133224fdcf3b12fe2e54948db72f42a8dff"
+      }
+    }
+  ]
+}

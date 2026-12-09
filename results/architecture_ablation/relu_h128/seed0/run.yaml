@@ -1,0 +1,13 @@
+model: mlp
+features_dir: data/processed/features
+output_dir: "F:\\Experiment\\\u56FD\u9645\u8C61\u68CB\u5C40\u9762\u8BC4\u4F30\\results\\\
+  architecture_ablation\\relu_h128\\seed0"
+learning_rate: 0.01
+l2: 0.0001
+batch_size: 256
+max_epochs: 30
+patience: 3
+validation_only: true
+hidden: 128
+activation: relu
+seed: 0

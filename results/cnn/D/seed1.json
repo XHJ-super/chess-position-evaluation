@@ -1,0 +1,133 @@
+{
+  "experiment": "cnn_spatial_encoding",
+  "cell": "D",
+  "model": "resnet6x64_gap_fc128",
+  "description": "ResNet 6×64 + GAP + FC128（易位拼 FC）",
+  "seed": 1,
+  "params": 459905,
+  "config": {
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 512,
+    "loss": "MSE(pawn)",
+    "target_units": "pawn (y 文件已是 cp/100)",
+    "max_epochs": 60,
+    "patience": 5,
+    "monitor": "val_mae_cp",
+    "weight_decay": 0.0,
+    "early_stop_restore": "best"
+  },
+  "best_epoch": 7,
+  "epochs_run": 12,
+  "val_best_mae_cp": 144.62349926068447,
+  "timing": {
+    "epoch_train_sec_mean": 32.946642416670024,
+    "epoch_train_sec_first": 33.30138839999563,
+    "total_sec": 406.93105909999576
+  },
+  "test": {
+    "all": {
+      "n": 86561,
+      "mae_cp": 143.84504859803104,
+      "rmse_cp": 211.71513993380967,
+      "spearman": 0.8356463244927667
+    },
+    "unseen_train": {
+      "n": 85843,
+      "mae_cp": 144.7267538056879,
+      "rmse_cp": 212.53945397328044,
+      "spearman": 0.8365629829825344
+    },
+    "seen_train": {
+      "n": 718,
+      "mae_cp": 38.429700212392305,
+      "rmse_cp": 54.87641311875417,
+      "spearman": 0.7037928285440567
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse_pawn2": 6.1231032526558025,
+      "val_mae_cp": 187.43584823932557,
+      "seconds": 33.30138839999563
+    },
+    {
+      "epoch": 2,
+      "train_mse_pawn2": 4.70897918839937,
+      "val_mae_cp": 272.7646867739317,
+      "seconds": 33.53672840000945
+    },
+    {
+      "epoch": 3,
+      "train_mse_pawn2": 4.2924829842890375,
+      "val_mae_cp": 188.13008647758585,
+      "seconds": 33.514195600000676
+    },
+    {
+      "epoch": 4,
+      "train_mse_pawn2": 4.043675949671877,
+      "val_mae_cp": 178.06410212348564,
+      "seconds": 33.41995099998894
+    },
+    {
+      "epoch": 5,
+      "train_mse_pawn2": 3.83079716119622,
+      "val_mae_cp": 193.50058938595419,
+      "seconds": 33.204759799991734
+    },
+    {
+      "epoch": 6,
+      "train_mse_pawn2": 3.6471089936941303,
+      "val_mae_cp": 169.18575406422033,
+      "seconds": 33.15925659998902
+    },
+    {
+      "epoch": 7,
+      "train_mse_pawn2": 3.492535391609743,
+      "val_mae_cp": 144.62349926068447,
+      "seconds": 32.721529200003715
+    },
+    {
+      "epoch": 8,
+      "train_mse_pawn2": 3.3604346976815216,
+      "val_mae_cp": 171.02596896678256,
+      "seconds": 32.81249320000643
+    },
+    {
+      "epoch": 9,
+      "train_mse_pawn2": 3.222854294582194,
+      "val_mae_cp": 158.8536316275089,
+      "seconds": 33.06504500002484
+    },
+    {
+      "epoch": 10,
+      "train_mse_pawn2": 3.122780041904817,
+      "val_mae_cp": 175.0004345051049,
+      "seconds": 33.3118312000006
+    },
+    {
+      "epoch": 11,
+      "train_mse_pawn2": 3.0076929814236246,
+      "val_mae_cp": 159.785942802678,
+      "seconds": 33.016857800015714
+    },
+    {
+      "epoch": 12,
+      "train_mse_pawn2": 2.9094604632466035,
+      "val_mae_cp": 163.57879801271585,
+      "seconds": 30.295672800013563
+    }
+  ],
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "git_commit": "499e13de9effba8ef8b9c1f0f42ea2521729e938",
+  "git_dirty": true,
+  "feature_sha256": "3096e49099b141dfdbb4c8f3d4a29baf8d76f60954c355b97e0da6d3d3dabbaf",
+  "unseen_rows": 85843
+}

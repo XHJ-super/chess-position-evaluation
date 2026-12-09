@@ -1,0 +1,138 @@
+{
+  "experiment": "cnn_spatial_encoding",
+  "cell": "A",
+  "model": "flat_mlp_772_256",
+  "description": "展平 772 维 + 256 隐层 MLP",
+  "seed": 0,
+  "params": 198145,
+  "config": {
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 512,
+    "loss": "MSE(pawn)",
+    "target_units": "pawn (y 文件已是 cp/100)",
+    "max_epochs": 20,
+    "patience": 5,
+    "monitor": "val_mae_cp",
+    "weight_decay": 0.0,
+    "early_stop_restore": "best"
+  },
+  "best_epoch": 6,
+  "epochs_run": 11,
+  "val_best_mae_cp": 163.00522361448176,
+  "timing": {
+    "epoch_train_sec_mean": 1.8523820181858768,
+    "epoch_train_sec_first": 2.314315199997509,
+    "total_sec": 21.099942000000738
+  },
+  "test": {
+    "all": {
+      "n": 86561,
+      "mae_cp": 162.34190029923192,
+      "rmse_cp": 230.45882785310985,
+      "spearman": 0.807856067278176
+    },
+    "unseen_train": {
+      "n": 85843,
+      "mae_cp": 163.2893706753002,
+      "rmse_cp": 231.31673120189268,
+      "spearman": 0.808831877469012
+    },
+    "seen_train": {
+      "n": 718,
+      "mae_cp": 49.06376730086163,
+      "rmse_cp": 75.80977034858327,
+      "spearman": 0.6029933163760464
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse_pawn2": 7.827922482337517,
+      "val_mae_cp": 176.30284870659085,
+      "seconds": 2.314315199997509,
+      "test_mae_cp": 174.77229518624878
+    },
+    {
+      "epoch": 2,
+      "train_mse_pawn2": 5.743116413637757,
+      "val_mae_cp": 169.81359550039363,
+      "seconds": 1.7516584000259172,
+      "test_mae_cp": 168.18936991174763
+    },
+    {
+      "epoch": 3,
+      "train_mse_pawn2": 5.210364305271716,
+      "val_mae_cp": 163.97917532181063,
+      "seconds": 1.880068400001619,
+      "test_mae_cp": 161.5933088910867
+    },
+    {
+      "epoch": 4,
+      "train_mse_pawn2": 4.822820662058005,
+      "val_mae_cp": 163.29821101429226,
+      "seconds": 1.7077602999925148,
+      "test_mae_cp": 161.6794789015039
+    },
+    {
+      "epoch": 5,
+      "train_mse_pawn2": 4.482536836312041,
+      "val_mae_cp": 163.42026327563573,
+      "seconds": 1.8531804000085685,
+      "test_mae_cp": 162.08418061149152
+    },
+    {
+      "epoch": 6,
+      "train_mse_pawn2": 4.206992426225679,
+      "val_mae_cp": 163.00522361448176,
+      "seconds": 1.8274734999868087,
+      "test_mae_cp": 162.34190029923192
+    },
+    {
+      "epoch": 7,
+      "train_mse_pawn2": 3.9746774981481527,
+      "val_mae_cp": 163.06152008951358,
+      "seconds": 1.7568144000251777,
+      "test_mae_cp": 162.12598893894776
+    },
+    {
+      "epoch": 8,
+      "train_mse_pawn2": 3.779572598336752,
+      "val_mae_cp": 165.1266726439167,
+      "seconds": 1.7925175999989733,
+      "test_mae_cp": 165.006054515656
+    },
+    {
+      "epoch": 9,
+      "train_mse_pawn2": 3.6144793833962825,
+      "val_mae_cp": 168.80149051438434,
+      "seconds": 1.7932503999909386,
+      "test_mae_cp": 168.19472581940082
+    },
+    {
+      "epoch": 10,
+      "train_mse_pawn2": 3.4756602596928188,
+      "val_mae_cp": 166.43080325744043,
+      "seconds": 1.7744936000090092,
+      "test_mae_cp": 166.28391597421046
+    },
+    {
+      "epoch": 11,
+      "train_mse_pawn2": 3.352591916572256,
+      "val_mae_cp": 167.6939871612377,
+      "seconds": 1.924670000007609,
+      "test_mae_cp": 167.33953134272065
+    }
+  ],
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "git_commit": "499e13de9effba8ef8b9c1f0f42ea2521729e938",
+  "git_dirty": true,
+  "feature_sha256": "3096e49099b141dfdbb4c8f3d4a29baf8d76f60954c355b97e0da6d3d3dabbaf",
+  "unseen_rows": 85843
+}

@@ -1,0 +1,36 @@
+# data
+data/raw/
+data/processed/
+
+# generated results
+results/models/
+results/predictions/
+results/figures/
+!results/figures/
+results/figures/*
+!results/figures/final_*.png
+
+# 消融实验的重产物：只保留 metrics/aggregate/summary 等小结果
+results/**/*.parquet
+results/**/model.npz
+results/**/*.npy
+results/**/*.log
+
+# local temp / caches
+.tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+pytest-cache-files-*/
+.ruff_cache/
+.venv/
+.venv-cnn/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# secrets
+.env
+kaggle.json

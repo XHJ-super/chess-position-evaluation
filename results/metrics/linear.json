@@ -1,0 +1,65 @@
+{
+  "model": "linear",
+  "feature_version": "v1",
+  "selected_lambda": 0.0001,
+  "lambda_grid": [
+    {
+      "lambda": 1e-06,
+      "val_mae_cp": null,
+      "status": "正规方程条件数过大：3.873e+12（阈值 1e+11）；请增大 lambda",
+      "fit_sec": 8.753
+    },
+    {
+      "lambda": 1e-05,
+      "val_mae_cp": null,
+      "status": "正规方程条件数过大：3.873e+11（阈值 1e+11）；请增大 lambda",
+      "fit_sec": 8.317
+    },
+    {
+      "lambda": 0.0001,
+      "val_mae_cp": 175.79429319506787,
+      "status": "ok",
+      "fit_sec": 7.366
+    },
+    {
+      "lambda": 0.001,
+      "val_mae_cp": 175.7943379724693,
+      "status": "ok",
+      "fit_sec": 8.65
+    },
+    {
+      "lambda": 0.01,
+      "val_mae_cp": 175.7947857300349,
+      "status": "ok",
+      "fit_sec": 8.836
+    }
+  ],
+  "splits": {
+    "train": {
+      "n": 687478,
+      "mae": 174.56906535512195,
+      "rmse": 246.16191601401502,
+      "spearman": 0.7813802628432298
+    },
+    "val": {
+      "n": 83783,
+      "mae": 175.79429319506787,
+      "rmse": 247.45789053777733,
+      "spearman": 0.7775962070136133
+    },
+    "test": {
+      "n": 86561,
+      "mae": 174.60248596247285,
+      "rmse": 246.4304759066841,
+      "spearman": 0.7822978263044753
+    }
+  },
+  "deterministic": true,
+  "seed": 0,
+  "n_features": 772,
+  "runtime_sec": 43.979,
+  "data_sha256": "d0f680c38de2bf060d983c1675f159b09c2a20ec2e5e41bd6601dc8f32dfdac0",
+  "split_sha256": "c3a811601821e91c2f834f41daa166910a280a32629b927b4f72c8f298d5bd44",
+  "features_meta_sha256": "7d9da4b95890d24825123ffc1650f4cac5c96709b0ee31ce83b647d9604dd4a1",
+  "git_commit": "ac4d992a1565e5d09d33b6ee572888e206e97d3b"
+}

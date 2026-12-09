@@ -1,0 +1,25 @@
+{
+  "model": "mlp",
+  "validation_only": true,
+  "activation": "relu",
+  "seed": 0,
+  "hidden": 256,
+  "fit_sec": 44.291721799992956,
+  "epochs": 7,
+  "best_epoch": 4,
+  "parameter_count": 198145,
+  "splits": {
+    "train": {
+      "n": 687478,
+      "mae": 161.35137969307007,
+      "rmse": 226.7742275497804,
+      "spearman": 0.8206505681864693
+    },
+    "val": {
+      "n": 83783,
+      "mae": 171.56488634750428,
+      "rmse": 239.82400408598906,
+      "spearman": 0.7936115640604924
+    }
+  }
+}

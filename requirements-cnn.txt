@@ -1,0 +1,16 @@
+# CNN 附加实验（空间编码 + 卷积）依赖
+#
+# 与主环境隔离：CNN 实验跑在独立 venv `.venv-cnn`，不修改 requirements.txt 的 numpy 环境。
+# 其余依赖（numpy / pandas / scipy / pyarrow / chess / matplotlib）仍由 requirements.txt 提供。
+#
+# 安装（Windows + Python 3.13，CUDA 12.6）：
+#   .venv-cnn\Scripts\python.exe -m pip install -r requirements-cnn.txt --index-url https://download.pytorch.org/whl/cu126
+#
+# 无 NVIDIA GPU 时改用 CPU 轮子：
+#   .venv-cnn\Scripts\python.exe -m pip install torch==2.14.1 torchvision==0.29.1
+#
+# 验收与排障过程见 docs/cuda_env.md；实验入口为 scripts/run_cnn_spatial.py。
+# 注：`+cu126` 是本地版本号，必须配合上面的 cu126 索引地址才能解析。
+
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126

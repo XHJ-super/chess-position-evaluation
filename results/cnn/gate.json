@@ -1,0 +1,7 @@
+{
+  "gate": "A vs B, seed 0, test MAE 差距 < 2 cp",
+  "A_mae_cp": 162.34190029923192,
+  "B_mae_cp": 162.34190029923192,
+  "abs_diff_cp": 0.0,
+  "passed": true
+}

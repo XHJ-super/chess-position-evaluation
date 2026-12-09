@@ -1,0 +1,9 @@
+model: linear
+seed: 0
+lambda_grid: [1.0e-6, 1.0e-5, 1.0e-4, 1.0e-3, 1.0e-2]
+features_dir: data/processed/features
+output:
+  metrics: results/metrics/linear.json
+  model: results/models/linear.npz
+  model_meta: results/models/linear.meta.json
+  predictions: results/predictions/linear_test.parquet

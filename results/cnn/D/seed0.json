@@ -1,0 +1,163 @@
+{
+  "experiment": "cnn_spatial_encoding",
+  "cell": "D",
+  "model": "resnet6x64_gap_fc128",
+  "description": "ResNet 6×64 + GAP + FC128（易位拼 FC）",
+  "seed": 0,
+  "params": 459905,
+  "config": {
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 512,
+    "loss": "MSE(pawn)",
+    "target_units": "pawn (y 文件已是 cp/100)",
+    "max_epochs": 60,
+    "patience": 5,
+    "monitor": "val_mae_cp",
+    "weight_decay": 0.0,
+    "early_stop_restore": "best"
+  },
+  "best_epoch": 12,
+  "epochs_run": 17,
+  "val_best_mae_cp": 142.8516695766662,
+  "timing": {
+    "epoch_train_sec_mean": 31.890753176477602,
+    "epoch_train_sec_first": 31.65245860000141,
+    "total_sec": 558.2660890000116
+  },
+  "test": {
+    "all": {
+      "n": 86561,
+      "mae_cp": 142.79210462260326,
+      "rmse_cp": 211.21293762668373,
+      "spearman": 0.8368002696829414
+    },
+    "unseen_train": {
+      "n": 85843,
+      "mae_cp": 143.70400463738528,
+      "rmse_cp": 212.05070108263806,
+      "spearman": 0.8376039771392152
+    },
+    "seen_train": {
+      "n": 718,
+      "mae_cp": 33.76671051545313,
+      "rmse_cp": 47.07529140808943,
+      "spearman": 0.7673970944297733
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse_pawn2": 6.065941092467476,
+      "val_mae_cp": 227.1094919528401,
+      "seconds": 31.65245860000141
+    },
+    {
+      "epoch": 2,
+      "train_mse_pawn2": 4.648667685778642,
+      "val_mae_cp": 188.88041217006227,
+      "seconds": 32.054656699998304
+    },
+    {
+      "epoch": 3,
+      "train_mse_pawn2": 4.255518811953683,
+      "val_mae_cp": 191.93094565913788,
+      "seconds": 29.59533179999562
+    },
+    {
+      "epoch": 4,
+      "train_mse_pawn2": 3.9945356047094966,
+      "val_mae_cp": 160.6566661848467,
+      "seconds": 28.522076000022935
+    },
+    {
+      "epoch": 5,
+      "train_mse_pawn2": 3.7917416340520194,
+      "val_mae_cp": 190.50187338929356,
+      "seconds": 28.739829800004372
+    },
+    {
+      "epoch": 6,
+      "train_mse_pawn2": 3.5979651363603047,
+      "val_mae_cp": 199.46642113791003,
+      "seconds": 31.27358710000408
+    },
+    {
+      "epoch": 7,
+      "train_mse_pawn2": 3.4469966377013055,
+      "val_mae_cp": 146.47165216104003,
+      "seconds": 31.53900810002233
+    },
+    {
+      "epoch": 8,
+      "train_mse_pawn2": 3.3070760951346903,
+      "val_mae_cp": 163.82194872655617,
+      "seconds": 32.66916799999308
+    },
+    {
+      "epoch": 9,
+      "train_mse_pawn2": 3.175038094347709,
+      "val_mae_cp": 231.9699213766536,
+      "seconds": 32.69756450000568
+    },
+    {
+      "epoch": 10,
+      "train_mse_pawn2": 3.0680734703383834,
+      "val_mae_cp": 217.37055705095418,
+      "seconds": 32.96901760000037
+    },
+    {
+      "epoch": 11,
+      "train_mse_pawn2": 2.9409282104523573,
+      "val_mae_cp": 156.32483041576424,
+      "seconds": 33.10961740001221
+    },
+    {
+      "epoch": 12,
+      "train_mse_pawn2": 2.8569610694744156,
+      "val_mae_cp": 142.8516695766662,
+      "seconds": 32.95187749998877
+    },
+    {
+      "epoch": 13,
+      "train_mse_pawn2": 2.7689719849125214,
+      "val_mae_cp": 194.40690822192389,
+      "seconds": 32.61319870001171
+    },
+    {
+      "epoch": 14,
+      "train_mse_pawn2": 2.6657717817075683,
+      "val_mae_cp": 143.03601559354462,
+      "seconds": 32.73011280002538
+    },
+    {
+      "epoch": 15,
+      "train_mse_pawn2": 2.594535291268958,
+      "val_mae_cp": 177.71268720025338,
+      "seconds": 32.62187000000267
+    },
+    {
+      "epoch": 16,
+      "train_mse_pawn2": 2.531574769098444,
+      "val_mae_cp": 181.04890993575597,
+      "seconds": 33.086535200010985
+    },
+    {
+      "epoch": 17,
+      "train_mse_pawn2": 2.4469207877177315,
+      "val_mae_cp": 191.08037416301386,
+      "seconds": 33.316894200019306
+    }
+  ],
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "git_commit": "499e13de9effba8ef8b9c1f0f42ea2521729e938",
+  "git_dirty": true,
+  "feature_sha256": "3096e49099b141dfdbb4c8f3d4a29baf8d76f60954c355b97e0da6d3d3dabbaf",
+  "unseen_rows": 85843
+}

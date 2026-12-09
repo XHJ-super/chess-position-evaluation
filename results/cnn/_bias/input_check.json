@@ -1,0 +1,15 @@
+{
+  "layout": {
+    "rows_checked": 20,
+    "passed": true
+  },
+  "roundtrip": {
+    "rows_checked": 5000,
+    "lossless": true
+  },
+  "unseen": {
+    "unseen_rows": 85843,
+    "seen_rows": 718,
+    "unseen_fraction": 0.9917052714270861
+  }
+}

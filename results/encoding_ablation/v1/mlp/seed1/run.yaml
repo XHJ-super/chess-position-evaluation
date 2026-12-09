@@ -1,0 +1,15 @@
+output_dir: "F:\\Experiment\\\u56FD\u9645\u8C61\u68CB\u5C40\u9762\u8BC4\u4F30\\results\\\
+  encoding_ablation\\v1\\mlp\\seed1"
+hidden: 256
+activation: relu
+learning_rate: 0.01
+regularization: 0.0001
+l2: 0.0001
+batch_size: 256
+max_epochs: 30
+patience: 3
+model: mlp
+seed: 1
+validation_only: true
+feature_version: v1
+features_dir: data/processed/features

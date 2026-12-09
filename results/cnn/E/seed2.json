@@ -1,0 +1,163 @@
+{
+  "experiment": "cnn_spatial_encoding",
+  "cell": "E",
+  "model": "conv3x3_16ch_castling_planes",
+  "description": "conv3x3 16 通道（含易位平面）+ GAP + FC128",
+  "seed": 2,
+  "params": 68673,
+  "config": {
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 512,
+    "loss": "MSE(pawn)",
+    "target_units": "pawn (y 文件已是 cp/100)",
+    "max_epochs": 60,
+    "patience": 5,
+    "monitor": "val_mae_cp",
+    "weight_decay": 0.0,
+    "early_stop_restore": "best"
+  },
+  "best_epoch": 12,
+  "epochs_run": 17,
+  "val_best_mae_cp": 145.64993404974743,
+  "timing": {
+    "epoch_train_sec_mean": 5.731128764706869,
+    "epoch_train_sec_first": 5.741729500005022,
+    "total_sec": 100.21032230000128
+  },
+  "test": {
+    "all": {
+      "n": 86561,
+      "mae_cp": 145.00639261381136,
+      "rmse_cp": 212.46495013940103,
+      "spearman": 0.8292464642919779
+    },
+    "unseen_train": {
+      "n": 85843,
+      "mae_cp": 145.90093708226107,
+      "rmse_cp": 213.29733812848818,
+      "spearman": 0.8303060006302705
+    },
+    "seen_train": {
+      "n": 718,
+      "mae_cp": 38.05600152031874,
+      "rmse_cp": 52.62978306022935,
+      "spearman": 0.6865340326016044
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse_pawn2": 7.790705513114417,
+      "val_mae_cp": 215.83250776005983,
+      "seconds": 5.741729500005022
+    },
+    {
+      "epoch": 2,
+      "train_mse_pawn2": 5.745758212483625,
+      "val_mae_cp": 167.521447547858,
+      "seconds": 5.911514599982183
+    },
+    {
+      "epoch": 3,
+      "train_mse_pawn2": 5.317128976395122,
+      "val_mae_cp": 161.94576490260985,
+      "seconds": 5.736656399996718
+    },
+    {
+      "epoch": 4,
+      "train_mse_pawn2": 5.073897858282546,
+      "val_mae_cp": 165.09614949620453,
+      "seconds": 5.652847899997141
+    },
+    {
+      "epoch": 5,
+      "train_mse_pawn2": 4.893914526740353,
+      "val_mae_cp": 156.39457096434904,
+      "seconds": 5.692613999999594
+    },
+    {
+      "epoch": 6,
+      "train_mse_pawn2": 4.709429783454175,
+      "val_mae_cp": 153.5756915514736,
+      "seconds": 5.643661700014491
+    },
+    {
+      "epoch": 7,
+      "train_mse_pawn2": 4.607747425828449,
+      "val_mae_cp": 172.8133314363715,
+      "seconds": 5.753801699989708
+    },
+    {
+      "epoch": 8,
+      "train_mse_pawn2": 4.503016201940048,
+      "val_mae_cp": 149.47609701757838,
+      "seconds": 5.725204200018197
+    },
+    {
+      "epoch": 9,
+      "train_mse_pawn2": 4.389472722321228,
+      "val_mae_cp": 158.34027582748797,
+      "seconds": 5.7141844000143465
+    },
+    {
+      "epoch": 10,
+      "train_mse_pawn2": 4.315388930246227,
+      "val_mae_cp": 155.2154692697768,
+      "seconds": 5.722309700009646
+    },
+    {
+      "epoch": 11,
+      "train_mse_pawn2": 4.252988373831753,
+      "val_mae_cp": 149.6696165671924,
+      "seconds": 5.690295400010655
+    },
+    {
+      "epoch": 12,
+      "train_mse_pawn2": 4.1737273280982965,
+      "val_mae_cp": 145.64993404974743,
+      "seconds": 5.727679199975682
+    },
+    {
+      "epoch": 13,
+      "train_mse_pawn2": 4.108778908637257,
+      "val_mae_cp": 146.3962343797804,
+      "seconds": 5.7932505999924615
+    },
+    {
+      "epoch": 14,
+      "train_mse_pawn2": 4.047935442599213,
+      "val_mae_cp": 155.36371519802097,
+      "seconds": 5.6532571999996435
+    },
+    {
+      "epoch": 15,
+      "train_mse_pawn2": 3.994565361396241,
+      "val_mae_cp": 158.00289938940628,
+      "seconds": 5.733437599992612
+    },
+    {
+      "epoch": 16,
+      "train_mse_pawn2": 3.964248800198362,
+      "val_mae_cp": 153.34262255515233,
+      "seconds": 5.778720800008159
+    },
+    {
+      "epoch": 17,
+      "train_mse_pawn2": 3.931267818780872,
+      "val_mae_cp": 152.0889143819712,
+      "seconds": 5.758024100010516
+    }
+  ],
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "git_commit": "499e13de9effba8ef8b9c1f0f42ea2521729e938",
+  "git_dirty": true,
+  "feature_sha256": "3096e49099b141dfdbb4c8f3d4a29baf8d76f60954c355b97e0da6d3d3dabbaf",
+  "unseen_rows": 85843
+}

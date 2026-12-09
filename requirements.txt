@@ -1,0 +1,14 @@
+# Python 3.13.9 (E:\anaconda\python.exe)
+# Install: E:\anaconda\python.exe -m pip install -r requirements.txt
+# Note: the PyPI package is `chess` (the python-chess library); import it as `import chess`.
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.7.2
+matplotlib==3.10.6
+Pillow==11.3.0
+chess==1.11.2
+pyarrow==21.0.0
+PyYAML==6.0.3
+pytest==8.4.2
+ruff==0.12.0

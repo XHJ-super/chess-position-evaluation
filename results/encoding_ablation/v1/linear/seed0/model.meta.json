@@ -1,0 +1,11 @@
+{
+  "feature_version": "v1",
+  "model": "ridge",
+  "lam": 0.0001,
+  "n_features": 772,
+  "b": 0.46460461815873144,
+  "w_shape": [
+    772
+  ],
+  "condition_number": 38731002818.35641
+}

@@ -1,0 +1,15 @@
+model: mlp
+hidden: 256
+lambda_grid: [0.01, 0.03, 0.05]
+l2: 1.0e-4
+batch_size: 256
+max_epochs: 30
+patience: 3
+seeds: [0, 1, 2]
+features_dir: data/processed/features
+output:
+  metrics: results/metrics/mlp.json
+  model_dir: results/models
+  predictions_dir: results/predictions
+  figure: results/figures/mlp_curve_seed0.png
+  worst_cases: results/metrics/mlp_worst_cases.csv
