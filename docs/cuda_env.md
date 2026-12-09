@@ -62,7 +62,7 @@
 
 ### 安装前（原环境，CPU 版，未改动）
 
-位于用户目录 `C:\Users\jim25\AppData\Roaming\Python\Python313\site-packages`：
+位于用户目录 `C:\Users\<your-username>\AppData\Roaming\Python\Python313\site-packages`：
 
 ```
 torch       2.11.0        # 纯 CPU 版
