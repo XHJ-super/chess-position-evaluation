@@ -15,6 +15,7 @@ results/**/*.parquet
 results/**/model.npz
 results/**/*.npy
 results/**/*.log
+results/**/frozen_source/
 
 # local temp / caches
 .tmp/

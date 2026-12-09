@@ -238,7 +238,7 @@ y = clip(score, -1500, 1500) / 100
   `row = 7 - square_rank(sq)`，`col = square_file(sq)`，`idx = row*8+col`。
 - 行棋方视角：轮到白走，前 384 维是白棋；轮到黑走，前 384 维是黑棋。
 
-v1 的棋子格点使用绝对棋盘坐标，黑方行棋时未纵向翻转。颜色交换并纵向镜像后，棋子平面对应纵向翻转，四个己方、对方易位位保持对应，完整向量通常不同。训练集分层抽样 1,200 例均验证该关系，审计见 `results/metrics/feature_symmetry_audit.json`。v2朝向规范化与验证对照已完成，执行结果见 `docs/整改任务卡_第五章.md`。
+v1 的棋子格点使用绝对棋盘坐标，黑方行棋时未纵向翻转。颜色交换并纵向镜像后，棋子平面对应纵向翻转，四个己方、对方易位位保持对应，完整向量通常不同。训练集分层抽样 1,200 例均验证该关系，审计见 `results/metrics/feature_symmetry_audit.json`。v2朝向规范化与验证对照已完成，执行结果见 `results/encoding_ablation/summary.json`。
 - v1 不编码 en passant（已知局限）。
 - 解析统一用 `chess.Board(fen)`；非法 FEN 抛 `ValueError`。
 
